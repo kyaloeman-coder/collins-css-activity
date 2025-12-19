@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+     <style>
+        div{
+            right: 50px;
+            border: 3px solid rgb(18, 18, 32);
+        }
+     div.absolute{
+        position: absolute;
+        left: 60px;
+        border: 3px solid lightslategray;
+        }
+        div.relative{
+        position: relative; 
+        left: 80px;
+        border: 3px solid limegreen;
+        }
+        div.fixed{
+        position: fixed;
+        top: 0;
+        right: 20px;
+        width: 200px;
+        border: 4px solid lightgreen;
+        }
+        div.sticky{
+        position: sticky;
+        top: 100px;
+        left: 40px;
+        width: 200px;
+        border: 5px solid lightskyblue;
+        }
+        </style>
+    </head>
+    <body>
+        <div class="absolute">This is an absolute positioned div.</div>
+        <div class="relative">This is a relative positioned div.</div>
+        <div class="fixed">This is a fixed positioned div.</div>
+        <div class="sticky">This is a sticky positioned div.</div>
+    </body>
+</html>
